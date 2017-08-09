@@ -28,10 +28,13 @@ Welcome to the pm2 wiki!
 
 几个常用命令：
 
-pm2 list：显示所有应用
-pm2 monit：显示应用监控面板
-pm2 logs：显示实时 log
-pm2 restart [id]：重启应用
-pm2 stop [id]：停止应用
-pm2 kill [id]：关闭应用
-pm2 delete name|id  从PM2中删除应用
+* pm2 list：显示所有应用
+* pm2 monit：显示应用监控面板
+* pm2 logs：显示实时 log
+* pm2 restart [id]：重启应用
+* pm2 stop [id]：停止应用
+* pm2 kill [id]：关闭应用
+* pm2 delete name|id  从PM2中删除应用
+
+
+更多信息请浏览 http://pm2.io/
